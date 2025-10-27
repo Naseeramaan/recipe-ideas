@@ -3,7 +3,7 @@
 A simple React app to search recipes by ingredient using TheMealDB API.
 
 ## Live demo
-https://YOUR-DEPLOYED-LINK
+https://hkcwrt-3000.csb.app/
 
 ## Tech
 - React
@@ -16,7 +16,7 @@ https://YOUR-DEPLOYED-LINK
 
 ## What I built with ChatGPT
 I iterated on the UI and logic using ChatGPT. The conversation where I guided design & implementation is shared here:
-[ChatGPT conversation link]
+[[ChatGPT conversation link]](https://chatgpt.com/share/68ff728e-45dc-8010-930f-fdb5d85196cd)
 
 ## Notes
 - Search by ingredient: https://www.themealdb.com/api/json/v1/1/filter.php?i={ingredient}
