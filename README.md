@@ -10,6 +10,15 @@ https://hkcwrt-3000.csb.app/
 - Tailwind CSS
 - TheMealDB API
 
+## Features
+✅ **Ingredient Search** — Search recipes by entering an ingredient (e.g., "chicken", "egg", "paneer")  
+✅ **Live Suggestions** — Autocomplete dropdown with top matching ingredients  
+✅ **Keyboard Navigation** — Use ↑ / ↓ / Enter to navigate and select suggestions  
+✅ **Detailed Recipe Modal** — Shows ingredients, measurements, and cooking instructions  
+✅ **Responsive Design** — Works perfectly on mobile and desktop using Tailwind CSS  
+✅ **Error Handling** — Gracefully handles invalid inputs or network issues  
+✅ **Clean UI** — Simple, modern, and user-friendly  
+
 ## How to run locally
 1. `npm install`
 2. `npm start`
